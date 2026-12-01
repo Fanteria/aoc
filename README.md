@@ -53,6 +53,9 @@ cargo bench
 
 # Benchmark a specific day
 cargo bench day01
+
+# Run test for specific day in specific year
+cargo test --bench 2025 day01
 ```
 
 ### Building

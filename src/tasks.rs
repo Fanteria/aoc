@@ -1,5 +1,6 @@
 mod year2024;
 mod year2025;
+mod year2026;
 
 use anyhow::{anyhow, Result};
 use clap::{Parser, ValueEnum};
@@ -56,6 +57,7 @@ impl Task {
             2015..=2023 => Err(anyhow!("This year is not implemented")),
             2024 => year2024::run_task(input, self.task_number, self.task_type),
             2025 => year2025::run_task(input, self.task_number, self.task_type),
+            2026 => year2026::run_task(input, self.task_number, self.task_type),
             _ => Err(anyhow!("Invalid year")),
         }
     }
